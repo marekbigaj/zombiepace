@@ -1,0 +1,32 @@
+{
+  "Metadata": {
+    "title": "ZombiePace — biegam wolno, ale biegam",
+    "description": "Blog biegowy amatora. Wolno, ale do przodu. Relacje z biegów, testy sprzętu, plany treningowe i szczera prawda o bieganiu bez talentu."
+  },
+  "Header": {
+    "nav": {
+      "blog": "Blog",
+      "raceResults": "Wyniki startów",
+      "routes": "Trasy",
+      "tools": "Narzędzia",
+      "about": "O mnie"
+    }
+  },
+  "HomePage": {
+    "latestPosts": "Ostatnie wpisy"
+  },
+  "FeaturedPost": {
+    "badge": "Wyróżniony",
+    "readMore": "Czytaj dalej"
+  },
+  "PostCard": {
+    "read": "Czytaj"
+  },
+  "PostList": {
+    "empty": "Brak postów. Zombie jeszcze nie dobiegł."
+  },
+  "Footer": {
+    "tagline": "biegam wolno, ale biegam",
+    "builtWith": "Zbudowany z bólem mięśni"
+  }
+}

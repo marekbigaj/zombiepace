@@ -1,0 +1,32 @@
+{
+  "Metadata": {
+    "title": "ZombiePace — running slow, but running",
+    "description": "An amateur running blog. Slow but steady. Race reports, gear reviews, training plans and the honest truth about running without talent."
+  },
+  "Header": {
+    "nav": {
+      "blog": "Blog",
+      "raceResults": "Race Results",
+      "routes": "Routes",
+      "tools": "Tools",
+      "about": "About"
+    }
+  },
+  "HomePage": {
+    "latestPosts": "Latest Posts"
+  },
+  "FeaturedPost": {
+    "badge": "Featured",
+    "readMore": "Read more"
+  },
+  "PostCard": {
+    "read": "Read"
+  },
+  "PostList": {
+    "empty": "No posts. The zombie hasn't arrived yet."
+  },
+  "Footer": {
+    "tagline": "running slow, but running",
+    "builtWith": "Built with muscle pain"
+  }
+}
