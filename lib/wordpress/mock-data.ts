@@ -24,6 +24,7 @@ export const mockPostsPl: WPPost[] = [
     date: '2026-03-15T08:00:00',
     slug: 'maraton-warszawski-2026-jak-nie-umrzec-na-30-km',
     status: 'publish',
+    sticky: true,
     title: { rendered: 'Maraton Warszawski 2026: jak nie umrzeć na 30 km' },
     excerpt: {
       rendered:
@@ -48,6 +49,7 @@ export const mockPostsPl: WPPost[] = [
     date: '2026-03-08T09:30:00',
     slug: 'but-do-biegania-test-po-500-km',
     status: 'publish',
+    sticky: false,
     title: { rendered: 'Test buta do biegania po 500 km: czy to już czas na emeryturę?' },
     excerpt: {
       rendered:
@@ -72,6 +74,7 @@ export const mockPostsPl: WPPost[] = [
     date: '2026-02-28T07:15:00',
     slug: 'plan-treningowy-na-polmaraton-dla-leniwych',
     status: 'publish',
+    sticky: false,
     title: { rendered: 'Plan treningowy na półmaraton dla leniwych (i realistów)' },
     excerpt: {
       rendered:
@@ -96,6 +99,7 @@ export const mockPostsPl: WPPost[] = [
     date: '2026-02-14T10:00:00',
     slug: 'co-jesc-przed-biegiem-eksperymenty',
     status: 'publish',
+    sticky: false,
     title: { rendered: 'Co jeść przed biegiem? Eksperymenty, których żałuję' },
     excerpt: {
       rendered:
@@ -120,6 +124,7 @@ export const mockPostsPl: WPPost[] = [
     date: '2026-01-30T08:45:00',
     slug: 'bieganie-w-zimie-poradnik-dla-nieodstraszonych',
     status: 'publish',
+    sticky: false,
     title: { rendered: 'Bieganie w zimie: poradnik dla nieodstraszonych (i trochę głupich)' },
     excerpt: {
       rendered:
@@ -147,6 +152,7 @@ export const mockPostsEn: WPPost[] = [
     date: '2026-03-15T08:00:00',
     slug: 'warsaw-marathon-2026-how-not-to-die-at-km-30',
     status: 'publish',
+    sticky: true,
     title: { rendered: 'Warsaw Marathon 2026: How Not to Die at km 30' },
     excerpt: {
       rendered:
@@ -171,6 +177,7 @@ export const mockPostsEn: WPPost[] = [
     date: '2026-03-08T09:30:00',
     slug: 'running-shoe-review-after-500-km',
     status: 'publish',
+    sticky: false,
     title: { rendered: 'Running Shoe Review After 500 km: Retirement Time?' },
     excerpt: {
       rendered:
@@ -195,6 +202,7 @@ export const mockPostsEn: WPPost[] = [
     date: '2026-02-28T07:15:00',
     slug: 'half-marathon-training-plan-for-the-lazy',
     status: 'publish',
+    sticky: false,
     title: { rendered: 'Half Marathon Training Plan for the Lazy (and Realistic)' },
     excerpt: {
       rendered:
@@ -219,6 +227,7 @@ export const mockPostsEn: WPPost[] = [
     date: '2026-02-14T10:00:00',
     slug: 'what-to-eat-before-a-run-experiments-i-regret',
     status: 'publish',
+    sticky: false,
     title: { rendered: 'What to Eat Before a Run: Experiments I Regret' },
     excerpt: {
       rendered:
@@ -243,6 +252,7 @@ export const mockPostsEn: WPPost[] = [
     date: '2026-01-30T08:45:00',
     slug: 'running-in-winter-a-guide-for-the-fearless',
     status: 'publish',
+    sticky: false,
     title: { rendered: 'Running in Winter: A Guide for the Fearless (and Slightly Stupid)' },
     excerpt: {
       rendered:

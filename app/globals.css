@@ -9,6 +9,6 @@
   }
 
   body {
-    @apply bg-gray-50 text-gray-900;
+    @apply bg-neutral-bg text-neutral-dark;
   }
 }

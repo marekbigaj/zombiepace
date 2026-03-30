@@ -52,6 +52,44 @@ export async function fetchPosts(params?: FetchPostsParams): Promise<WPPost[]> {
   return apiFetch<WPPost[]>(`/wp/v2/posts?${query}`)
 }
 
+export async function fetchFeaturedPost(locale?: string): Promise<WPPost> {
+  if (USE_MOCK) {
+    const posts = locale === 'en' ? mockPostsEn : mockPostsPl
+    return posts.find((p) => p.sticky) ?? posts[0]
+  }
+  const query = new URLSearchParams({ _embed: '1', per_page: '1', sticky: 'true' })
+  if (locale) query.set('lang', locale)
+  const sticky = await apiFetch<WPPost[]>(`/wp/v2/posts?${query}`)
+  if (sticky.length) return sticky[0]
+  const fallback = await apiFetch<WPPost[]>(`/wp/v2/posts?_embed=1&per_page=1`)
+  if (!fallback.length) throw new Error('No posts found')
+  return fallback[0]
+}
+
+export async function fetchAboutPage(locale?: string): Promise<WPPage> {
+  if (USE_MOCK) {
+    return {
+      id: 0,
+      date: '',
+      slug: 'about',
+      title: { rendered: 'O mnie' },
+      content: { rendered: '' },
+      excerpt: {
+        rendered:
+          locale === 'en'
+            ? 'Amateur runner. I started in 2019 with a goal of finishing 5k without stopping. I\'m still not sure I\'ve fully managed that. I run slowly, I fall often, and somehow I keep signing up for the next race.'
+            : 'Amatorski biegacz. Zacząłem w 2019 roku z celem ukończenia 5 km bez zatrzymywania się. Do dziś nie jestem pewien, czy mi się to w pełni udało. Biegam wolno, upadam często i jakoś wciąż zapisuję się na kolejny bieg.',
+      },
+    }
+  }
+  const slug = 'about'
+  const query = new URLSearchParams({ slug })
+  if (locale) query.set('lang', locale)
+  const pages = await apiFetch<WPPage[]>(`/wp/v2/pages?${query}`)
+  if (!pages.length) throw new Error(`Page not found: ${slug}`)
+  return pages[0]
+}
+
 export async function fetchPost(slug: string, locale?: string): Promise<WPPost> {
   if (USE_MOCK) {
     const posts = locale === 'en' ? mockPostsEn : mockPostsPl

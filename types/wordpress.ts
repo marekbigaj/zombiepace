@@ -7,6 +7,7 @@ export interface WPPost {
   date: string
   slug: string
   status: string
+  sticky: boolean
   title: WPRendered
   excerpt: WPRendered
   content: WPRendered

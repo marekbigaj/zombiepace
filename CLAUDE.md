@@ -86,6 +86,10 @@ For feature specs see: @specs/
 - No inline `style` props
 - Use `cn()` utility (from `lib/utils.ts`) for conditional class merging
 - Responsive design mobile-first: `sm:`, `md:`, `lg:` breakpoints
+- **Always use design tokens from `tailwind.config.ts`** — never use raw Tailwind color classes like `gray-500`, `orange-500` etc. directly in components
+  - Accent colors: `brand-accent`, `brand-accent-dark`, `brand-accent-light`, `brand-accent-muted`, `brand-accent-subtle`
+  - Neutral colors: `neutral-bg`, `neutral-surface`, `neutral-fill`, `neutral-border`, `neutral-on-dark`, `neutral-subtle`, `neutral-muted`, `neutral-secondary`, `neutral-dark`, `neutral-darkest`
+  - Exception: `text-white` and opacity modifiers (e.g. `bg-white/10`) on dark/accent backgrounds are allowed
 
 ## Redux Toolkit Rules
 
@@ -102,6 +106,16 @@ For feature specs see: @specs/
 - Spec contains: goal, user stories, acceptance criteria, components needed, API endpoints used
 - Do not implement a feature without an approved spec
 - See `specs/SPEC_TEMPLATE.md` for the template
+
+## Testing
+
+- **Framework**: Vitest (`npm test` — single run, `npm run test:watch` — watch mode)
+- **Scope**: unit tests for pure functions in `lib/` — helpers, utilities, data transformations
+- **No component tests** at this stage — components are primarily presentational and Server Components
+- Test files colocated with source: `helpers.ts` → `helpers.test.ts`
+- Use `describe` + `it` blocks; test one behavior per `it`
+- Do not mock internal modules — test real implementations
+- Run tests after any change to `lib/` files
 
 ## Git Conventions
 

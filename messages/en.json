@@ -25,6 +25,11 @@
   "PostList": {
     "empty": "No posts. The zombie hasn't arrived yet."
   },
+  "AboutSidebar": {
+    "name": "Marek",
+    "photoAlt": "Photo of the ZombiePace blog author",
+    "cta": "Read my story"
+  },
   "Footer": {
     "tagline": "running slow, but running",
     "builtWith": "Built with muscle pain"

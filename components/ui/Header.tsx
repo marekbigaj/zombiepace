@@ -25,7 +25,7 @@ export function Header() {
   }
 
   return (
-    <header className="sticky top-0 z-50 bg-white border-b border-gray-200 shadow-sm">
+    <header className="sticky top-0 z-50 bg-neutral-surface border-b border-neutral-border shadow-sm">
       <div className="max-w-5xl mx-auto px-4 sm:px-6">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
@@ -35,8 +35,8 @@ export function Header() {
             onClick={() => setMenuOpen(false)}
           >
             <span className="text-2xl" role="img" aria-label="zombie">🧟</span>
-            <span className="font-bold text-lg tracking-tight text-gray-900 group-hover:text-orange-500 transition-colors">
-              Zombie<span className="text-orange-500">Pace</span>
+            <span className="font-bold text-lg tracking-tight text-neutral-dark group-hover:text-brand-accent transition-colors">
+              Zombie<span className="text-brand-accent">Pace</span>
             </span>
           </Link>
 
@@ -47,7 +47,7 @@ export function Header() {
                 <Link
                   key={link.href}
                   href={link.href}
-                  className="px-3 py-2 text-sm font-medium text-gray-600 hover:text-orange-500 hover:bg-orange-50 rounded-md transition-colors"
+                  className="px-3 py-2 text-sm font-medium text-neutral-secondary hover:text-brand-accent hover:bg-brand-accent-subtle rounded-md transition-colors"
                 >
                   {link.label}
                 </Link>
@@ -61,7 +61,7 @@ export function Header() {
             <LanguageSwitcher locale={locale} onSwitch={switchLocale} />
             <button
               type="button"
-              className="p-2 rounded-md text-gray-600 hover:text-orange-500 hover:bg-orange-50 transition-colors"
+              className="p-2 rounded-md text-neutral-secondary hover:text-brand-accent hover:bg-brand-accent-subtle transition-colors"
               aria-label="Otwórz menu"
               onClick={() => setMenuOpen((v) => !v)}
             >
@@ -90,13 +90,13 @@ export function Header() {
 
       {/* Mobile menu */}
       {menuOpen && (
-        <div className="md:hidden border-t border-gray-100 bg-white">
+        <div className="md:hidden border-t border-neutral-fill bg-neutral-surface">
           <nav className="max-w-5xl mx-auto px-4 py-3 flex flex-col gap-1">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
-                className="px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-orange-500 hover:bg-orange-50 rounded-md transition-colors"
+                className="px-3 py-2.5 text-sm font-medium text-neutral-secondary hover:text-brand-accent hover:bg-brand-accent-subtle rounded-md transition-colors"
                 onClick={() => setMenuOpen(false)}
               >
                 {link.label}
@@ -116,15 +116,15 @@ interface LanguageSwitcherProps {
 
 function LanguageSwitcher({ locale, onSwitch }: LanguageSwitcherProps) {
   return (
-    <div className="flex items-center rounded-full border border-gray-200 overflow-hidden text-xs font-semibold">
+    <div className="flex items-center rounded-full border border-neutral-border overflow-hidden text-xs font-semibold">
       <button
         type="button"
         onClick={() => onSwitch('pl')}
         className={cn(
           'px-2.5 py-1 transition-colors',
           locale === 'pl'
-            ? 'bg-orange-500 text-white'
-            : 'text-gray-500 hover:text-orange-500',
+            ? 'bg-brand-accent text-white'
+            : 'text-neutral-muted hover:text-brand-accent',
         )}
       >
         PL
@@ -135,8 +135,8 @@ function LanguageSwitcher({ locale, onSwitch }: LanguageSwitcherProps) {
         className={cn(
           'px-2.5 py-1 transition-colors',
           locale === 'en'
-            ? 'bg-orange-500 text-white'
-            : 'text-gray-500 hover:text-orange-500',
+            ? 'bg-brand-accent text-white'
+            : 'text-neutral-muted hover:text-brand-accent',
         )}
       >
         EN

@@ -25,6 +25,11 @@
   "PostList": {
     "empty": "Brak postów. Zombie jeszcze nie dobiegł."
   },
+  "AboutSidebar": {
+    "name": "Marek",
+    "photoAlt": "Zdjęcie autora bloga ZombiePace",
+    "cta": "Czytaj moją historię"
+  },
   "Footer": {
     "tagline": "biegam wolno, ale biegam",
     "builtWith": "Zbudowany z bólem mięśni"
